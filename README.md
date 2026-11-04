@@ -36,3 +36,15 @@ and expect the product, supported workflows, and examples to evolve quickly.
 
 Stitchable is proprietary software. This repository publishes product information,
 examples, and release downloads; the application source code is not open source.
+
+## Linux installation
+
+Install the downloaded `.deb` with `sudo apt install ./<package-file>.deb`.
+APT needs access to a working repository for your distribution to fetch missing
+system libraries, including WebKitGTK and the app indicator library. Inspect the
+complete list with `dpkg-deb --field ./<package-file>.deb Depends`.
+
+On a locked-down machine, use an approved internal APT mirror or stage the full
+dependency set from a connected machine running the same distribution release
+and architecture. The app's `.deb` alone is not an offline installation kit.
+An AppImage bundles more libraries but still needs a compatible Linux desktop.
